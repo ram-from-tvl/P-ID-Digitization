@@ -1,0 +1,24 @@
+# P&ID Digitization - Requirements
+# ==================================
+
+# Core dependencies
+numpy>=1.21.0
+opencv-contrib-python>=4.8.0
+Pillow>=9.0.0
+
+# Symbol Detection (YOLO)
+ultralytics>=8.0.0
+torch>=2.0.0
+
+# Text Detection (OCR)
+easyocr>=1.7.0
+
+# Graph Construction
+networkx>=3.0
+shapely>=2.0.0
+
+# Database
+neo4j>=5.0.0
+
+# Optional: GPU support (uncomment if using CUDA)
+# torch-cuda>=2.0.0
